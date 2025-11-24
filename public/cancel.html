@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Cancelled - PayPal Donation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cancel-card">
+            <div class="cancel-icon">❌</div>
+            <h1>Payment Cancelled</h1>
+            <p class="cancel-message">Your payment was cancelled. No charges were made to your account.</p>
+            
+            <div class="action-buttons">
+                <a href="/" class="btn-primary">Try Again</a>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Clear session storage on cancel
+        sessionStorage.removeItem('orderId');
+        sessionStorage.removeItem('donorName');
+        sessionStorage.removeItem('donationAmount');
+        sessionStorage.removeItem('donationCurrency');
+    </script>
+</body>
+</html>
+
